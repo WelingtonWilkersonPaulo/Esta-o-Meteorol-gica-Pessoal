@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estação Meteorológica Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-app">
+        <header>
+            <h1>Clima em Tempo Real</h1>
+            
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Digite a cidade...">
+                <button id="btnSearch">Buscar</button>
+                <button id="btnLocation" title="Usar minha localização">📍</button>
+            </div>
+
+            <!-- Desafio 1: Container para botões do histórico -->
+            <div id="historyContainer" class="history-container"></div>
+        </header>
+
+        <main id="weatherCard" class="card hidden">
+            <h2 id="cityName">Cidade</h2>
+            <img id="weatherIcon" src="" alt="Ícone do tempo">
+            <div class="temp-container">
+                <span id="temperature">--</span>°C
+            </div>
+            <p id="description">Descrição do tempo</p>
+            
+            <div class="details">
+                <div class="col">
+                    <span>Umidade</span>
+                    <strong id="humidity">--%</strong>
+                </div>
+                <div class="col">
+                    <span>Vento</span>
+                    <strong id="wind">-- km/h</strong>
+                </div>
+            </div>
+        </main>
+
+        <p id="errorMessage" class="error-msg hidden">Cidade não encontrada. Tente novamente.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
